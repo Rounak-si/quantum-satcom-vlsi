@@ -1,0 +1,4 @@
+{'code': 'parity', 'cases': 512, 'passed': 512, 'true_positive': 256, 'false_negative': 240, 'true_negative': 16, 'false_positive': 0, 'min_undetected_weight': 2}
+{'code': 'crc3', 'cases': 2048, 'passed': 2048, 'true_positive': 1792, 'false_negative': 240, 'true_negative': 16, 'false_positive': 0, 'min_undetected_weight': 3}
+{'code': 'hamming74', 'cases': 2048, 'passed': 2048, 'true_positive': 1792, 'false_negative': 240, 'true_negative': 16, 'false_positive': 0, 'min_undetected_weight': 3}
+{'code': 'grid2x2', 'cases': 4096, 'passed': 4096, 'true_positive': 3840, 'false_negative': 240, 'true_negative': 16, 'false_positive': 0, 'min_undetected_weight': 3}

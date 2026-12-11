@@ -1,0 +1,7 @@
+{
+  "circuit": "X followed by Z-basis measurement",
+  "shots": 32,
+  "counts": {
+    "1": 32
+  }
+}

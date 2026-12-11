@@ -1,0 +1,1 @@
+Environment smoke circuit: {'1': 32}

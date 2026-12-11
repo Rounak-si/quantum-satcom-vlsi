@@ -1,0 +1,5 @@
+* text=auto
+*.csv -text
+examples/day4_original.py -text
+*.pdf binary
+*.png binary

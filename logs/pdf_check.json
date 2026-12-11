@@ -1,0 +1,59 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "text_chars": 1509,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 2,
+      "text_chars": 2075,
+      "embedded_images": 0,
+      "external_links": 0
+    },
+    {
+      "page": 3,
+      "text_chars": 1501,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 4,
+      "text_chars": 1411,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 5,
+      "text_chars": 1664,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 6,
+      "text_chars": 1363,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 7,
+      "text_chars": 2073,
+      "embedded_images": 1,
+      "external_links": 0
+    },
+    {
+      "page": 8,
+      "text_chars": 3000,
+      "embedded_images": 0,
+      "external_links": 29
+    },
+    {
+      "page": 9,
+      "text_chars": 1548,
+      "embedded_images": 0,
+      "external_links": 0
+    }
+  ],
+  "status": "PASS"
+}

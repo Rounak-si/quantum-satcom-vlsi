@@ -1,0 +1,24 @@
+{
+  "vector_counts": {
+    "parity": 512,
+    "crc3": 2048,
+    "hamming74": 2048,
+    "grid2x2": 4096
+  },
+  "vector_sha256": {
+    "test_vectors.csv": "259a35037452de9a9427290f58db5c244c479e86ab867a59db0a03b1dbc1b20e",
+    "crc3_vectors.csv": "44b9a5eea5cd37d0e9581e0aa5b86947dc6bb429af137d20ba38016832252f31",
+    "hamming74_vectors.csv": "012b65e69a80f1ddd938c8d8270ff16d2fbcf5071615a02042ac79f701777e41",
+    "grid2x2_vectors.csv": "b432fadd06b731d8d62a3694da1e5930ef563f9d70feac02fddbde96924d9912"
+  },
+  "gate_rows": 22,
+  "generator_rows": 32,
+  "larger_packet_trials": 288,
+  "larger_linear_basis": 118,
+  "variant_rows": 592,
+  "pytest_cases": 13,
+  "png_svg_pairs": 25,
+  "pdf_bytes": 729693,
+  "seed": 271828,
+  "status": "PASS"
+}

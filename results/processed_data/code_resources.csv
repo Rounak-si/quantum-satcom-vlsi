@@ -1,0 +1,17 @@
+code,stage,qubits,output_ancillas,scratch,garbage,topology,logical_gates,logical_cx,logical_ccx,logical_depth,mapped_gates,mapped_depth,mapped_two_qubit
+parity,TX,5,1,0,0,full,4,4,0,4,4,4,4
+parity,TX,5,1,0,0,line,4,4,0,4,40,28,40
+parity,RX,6,1,0,0,full,5,5,0,5,5,5,5
+parity,RX,6,1,0,0,line,5,5,0,5,65,37,65
+crc3,TX,7,3,0,0,full,9,9,0,6,9,6,9
+crc3,TX,7,3,0,0,line,9,9,0,6,96,62,96
+crc3,RX,10,3,0,0,full,12,12,0,7,12,7,12
+crc3,RX,10,3,0,0,line,12,12,0,7,213,91,213
+hamming74,TX,7,3,0,0,full,9,9,0,5,9,5,9
+hamming74,TX,7,3,0,0,line,9,9,0,5,96,64,96
+hamming74,RX,10,3,0,0,full,12,12,0,6,12,6,12
+hamming74,RX,10,3,0,0,line,12,12,0,6,213,91,213
+grid2x2,TX,8,4,0,0,full,8,8,0,4,8,4,8
+grid2x2,TX,8,4,0,0,line,8,8,0,4,107,61,107
+grid2x2,RX,12,4,0,0,full,12,12,0,5,12,5,12
+grid2x2,RX,12,4,0,0,line,12,12,0,5,279,97,279

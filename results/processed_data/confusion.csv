@@ -1,0 +1,5 @@
+code,cases,passed,true_positive,false_negative,true_negative,false_positive,min_undetected_weight
+parity,512,512,256,240,16,0,2
+crc3,2048,2048,1792,240,16,0,3
+hamming74,2048,2048,1792,240,16,0,3
+grid2x2,4096,4096,3840,240,16,0,3
