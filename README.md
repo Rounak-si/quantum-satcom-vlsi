@@ -47,4 +47,9 @@ Use a volume with room for temporary package downloads, the environment and the 
 
 A positive syndrome flag means that the received word fails a check. A zero flag admits clean words and undetectable corruption. The program tests classical payloads prepared as computational-basis states. All quantum results here come from local simulation.
 
-For provenance see [the execution checkpoint](CHECKPOINT.md), [runtime](logs/environment.json), [acceptance audit](logs/audit.json) and [PDF audit](logs/pdf_check.json). Both the working and delivered repositories are local. No remote publication was performed.
+For provenance see [the execution checkpoint](CHECKPOINT.md), [runtime](logs/environment.json), [acceptance audit](logs/audit.json) and [PDF audit](logs/pdf_check.json). Both the working and delivered repositories are local. No remote publication was performed. 
+
+
+
+
+made by Rounak
