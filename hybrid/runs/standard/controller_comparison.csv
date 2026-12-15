@@ -1,0 +1,3 @@
+mode,events,cycles,mean_cycles_per_event,fault_latched
+fixed,307,1611,5.247557003257329,1
+adaptive,307,1205,3.9250814332247557,1

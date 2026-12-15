@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "seed": 314159,
+  "profiles": {
+    "fast": {
+      "random_states": 1,
+      "noise_shots": 24,
+      "network_shots": 192
+    },
+    "standard": {
+      "random_states": 2,
+      "noise_shots": 128,
+      "network_shots": 1024
+    },
+    "extended": {
+      "random_states": 8,
+      "noise_shots": 512,
+      "network_shots": 4096
+    }
+  },
+  "scenarios": [
+    {
+      "name": "clear"
+    },
+    {
+      "name": "hazy",
+      "range_km": 900,
+      "elevation_deg": 25,
+      "zenith_optical_depth": 0.45,
+      "pointing_rms_urad": 3,
+      "background_per_second": 25000,
+      "rotation_rad": 0.12
+    },
+    {
+      "name": "bright",
+      "range_km": 1200,
+      "elevation_deg": 15,
+      "zenith_optical_depth": 0.65,
+      "pointing_rms_urad": 6,
+      "background_per_second": 800000,
+      "rotation_rad": 0.2
+    },
+    {
+      "name": "rotated",
+      "rotation_rad": 0.5235987755982988,
+      "phase_flip": 0
+    },
+    {
+      "name": "closed",
+      "available": false
+    }
+  ]
+}

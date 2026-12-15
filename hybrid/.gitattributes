@@ -1,0 +1,5 @@
+*.qpy binary
+*.qasm -text
+*.svg -text
+*.csv -text
+

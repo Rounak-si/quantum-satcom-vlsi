@@ -1,0 +1,242 @@
+[
+  {
+    "attack": "none",
+    "link": "clear",
+    "protocol": "bb84",
+    "seconds": 0.18773819999478292
+  },
+  {
+    "attack": "intercept",
+    "link": "clear",
+    "protocol": "bb84",
+    "seconds": 0.11869360000127926
+  },
+  {
+    "attack": "invert",
+    "link": "clear",
+    "protocol": "bb84",
+    "seconds": 0.04858880001120269
+  },
+  {
+    "attack": "wrong_basis",
+    "link": "clear",
+    "protocol": "bb84",
+    "seconds": 0.061692400005995296
+  },
+  {
+    "attack": "none",
+    "link": "clear",
+    "protocol": "e91",
+    "seconds": 0.05914749999647029
+  },
+  {
+    "attack": "intercept",
+    "link": "clear",
+    "protocol": "e91",
+    "seconds": 0.04408849999890663
+  },
+  {
+    "attack": "invert",
+    "link": "clear",
+    "protocol": "e91",
+    "seconds": 0.026328199994168244
+  },
+  {
+    "attack": "z_measure",
+    "link": "clear",
+    "protocol": "e91",
+    "seconds": 0.040731499990215525
+  },
+  {
+    "attack": "none",
+    "link": "hazy",
+    "protocol": "bb84",
+    "seconds": 0.06457840000803117
+  },
+  {
+    "attack": "intercept",
+    "link": "hazy",
+    "protocol": "bb84",
+    "seconds": 0.04965099999390077
+  },
+  {
+    "attack": "invert",
+    "link": "hazy",
+    "protocol": "bb84",
+    "seconds": 0.0538422000099672
+  },
+  {
+    "attack": "wrong_basis",
+    "link": "hazy",
+    "protocol": "bb84",
+    "seconds": 0.06108230000245385
+  },
+  {
+    "attack": "none",
+    "link": "hazy",
+    "protocol": "e91",
+    "seconds": 0.02812749998702202
+  },
+  {
+    "attack": "intercept",
+    "link": "hazy",
+    "protocol": "e91",
+    "seconds": 0.023000200002570637
+  },
+  {
+    "attack": "invert",
+    "link": "hazy",
+    "protocol": "e91",
+    "seconds": 0.04133370000636205
+  },
+  {
+    "attack": "z_measure",
+    "link": "hazy",
+    "protocol": "e91",
+    "seconds": 0.039458100000047125
+  },
+  {
+    "attack": "none",
+    "link": "bright",
+    "protocol": "bb84",
+    "seconds": 0.08620580000570044
+  },
+  {
+    "attack": "intercept",
+    "link": "bright",
+    "protocol": "bb84",
+    "seconds": 0.04963159999169875
+  },
+  {
+    "attack": "invert",
+    "link": "bright",
+    "protocol": "bb84",
+    "seconds": 0.05073930000071414
+  },
+  {
+    "attack": "wrong_basis",
+    "link": "bright",
+    "protocol": "bb84",
+    "seconds": 0.03975559999526013
+  },
+  {
+    "attack": "none",
+    "link": "bright",
+    "protocol": "e91",
+    "seconds": 0.019126600003801286
+  },
+  {
+    "attack": "intercept",
+    "link": "bright",
+    "protocol": "e91",
+    "seconds": 0.01856650000263471
+  },
+  {
+    "attack": "invert",
+    "link": "bright",
+    "protocol": "e91",
+    "seconds": 0.02165660000173375
+  },
+  {
+    "attack": "z_measure",
+    "link": "bright",
+    "protocol": "e91",
+    "seconds": 0.02431399999477435
+  },
+  {
+    "attack": "none",
+    "link": "rotated",
+    "protocol": "bb84",
+    "seconds": 0.045910300003015436
+  },
+  {
+    "attack": "intercept",
+    "link": "rotated",
+    "protocol": "bb84",
+    "seconds": 0.05637479999859352
+  },
+  {
+    "attack": "invert",
+    "link": "rotated",
+    "protocol": "bb84",
+    "seconds": 0.0483442999975523
+  },
+  {
+    "attack": "wrong_basis",
+    "link": "rotated",
+    "protocol": "bb84",
+    "seconds": 0.053752100007841364
+  },
+  {
+    "attack": "none",
+    "link": "rotated",
+    "protocol": "e91",
+    "seconds": 0.025562599999830127
+  },
+  {
+    "attack": "intercept",
+    "link": "rotated",
+    "protocol": "e91",
+    "seconds": 0.02982989999873098
+  },
+  {
+    "attack": "invert",
+    "link": "rotated",
+    "protocol": "e91",
+    "seconds": 0.028073100009351037
+  },
+  {
+    "attack": "z_measure",
+    "link": "rotated",
+    "protocol": "e91",
+    "seconds": 0.02484359999652952
+  },
+  {
+    "attack": "none",
+    "link": "closed",
+    "protocol": "bb84",
+    "seconds": 0.02926809999917168
+  },
+  {
+    "attack": "intercept",
+    "link": "closed",
+    "protocol": "bb84",
+    "seconds": 0.044516900001326576
+  },
+  {
+    "attack": "invert",
+    "link": "closed",
+    "protocol": "bb84",
+    "seconds": 0.0600412000057986
+  },
+  {
+    "attack": "wrong_basis",
+    "link": "closed",
+    "protocol": "bb84",
+    "seconds": 0.04631229999358766
+  },
+  {
+    "attack": "none",
+    "link": "closed",
+    "protocol": "e91",
+    "seconds": 0.023933800010127015
+  },
+  {
+    "attack": "intercept",
+    "link": "closed",
+    "protocol": "e91",
+    "seconds": 0.026433799997903407
+  },
+  {
+    "attack": "invert",
+    "link": "closed",
+    "protocol": "e91",
+    "seconds": 0.019587799994042143
+  },
+  {
+    "attack": "z_measure",
+    "link": "closed",
+    "protocol": "e91",
+    "seconds": 0.01787700000568293
+  }
+]

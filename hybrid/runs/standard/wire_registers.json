@@ -1,0 +1,669 @@
+[
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_x",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_y",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_z",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_h",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_cx",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_cz",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_ccx",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_swap",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_cswap",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [],
+    "family": "primitive",
+    "name": "gate_ch",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [],
+    "family": "function",
+    "name": "uncompute_and",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [],
+    "family": "function",
+    "name": "and3_direct",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [],
+    "family": "function",
+    "name": "and3_clean",
+    "qregs": [
+      [
+        "q",
+        5
+      ]
+    ],
+    "qubits": 5
+  },
+  {
+    "cregs": [],
+    "family": "function",
+    "name": "and3_borrowed",
+    "qregs": [
+      [
+        "q",
+        5
+      ]
+    ],
+    "qubits": 5
+  },
+  {
+    "cregs": [],
+    "family": "boolean",
+    "name": "hamming_encode",
+    "qregs": [
+      [
+        "q",
+        7
+      ]
+    ],
+    "qubits": 7
+  },
+  {
+    "cregs": [],
+    "family": "boolean",
+    "name": "hamming_correct",
+    "qregs": [
+      [
+        "q",
+        22
+      ]
+    ],
+    "qubits": 22
+  },
+  {
+    "cregs": [],
+    "family": "boolean",
+    "name": "secded_encode",
+    "qregs": [
+      [
+        "q",
+        8
+      ]
+    ],
+    "qubits": 8
+  },
+  {
+    "cregs": [],
+    "family": "boolean",
+    "name": "secded_correct",
+    "qregs": [
+      [
+        "q",
+        26
+      ]
+    ],
+    "qubits": 26
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "bit_encoder",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "bit_decoder",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "bit_reused",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "bit_separate",
+    "qregs": [
+      [
+        "q",
+        5
+      ]
+    ],
+    "qubits": 5
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "bit_syndrome",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "phase_encoder",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "phase_decoder",
+    "qregs": [
+      [
+        "q",
+        3
+      ]
+    ],
+    "qubits": 3
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "phase_reused",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "phase_separate",
+    "qregs": [
+      [
+        "q",
+        5
+      ]
+    ],
+    "qubits": 5
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "phase_syndrome",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "shor_encoder",
+    "qregs": [
+      [
+        "q",
+        9
+      ]
+    ],
+    "qubits": 9
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "shor_decoder",
+    "qregs": [
+      [
+        "q",
+        9
+      ]
+    ],
+    "qubits": 9
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        8
+      ]
+    ],
+    "family": "qec",
+    "name": "shor_reused",
+    "qregs": [
+      [
+        "q",
+        10
+      ]
+    ],
+    "qubits": 10
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        8
+      ]
+    ],
+    "family": "qec",
+    "name": "shor_separate",
+    "qregs": [
+      [
+        "q",
+        17
+      ]
+    ],
+    "qubits": 17
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        8
+      ]
+    ],
+    "family": "qec",
+    "name": "shor_syndrome",
+    "qregs": [
+      [
+        "q",
+        10
+      ]
+    ],
+    "qubits": 10
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "steane_encoder",
+    "qregs": [
+      [
+        "q",
+        7
+      ]
+    ],
+    "qubits": 7
+  },
+  {
+    "cregs": [],
+    "family": "qec",
+    "name": "steane_decoder",
+    "qregs": [
+      [
+        "q",
+        7
+      ]
+    ],
+    "qubits": 7
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        6
+      ]
+    ],
+    "family": "qec",
+    "name": "steane_reused",
+    "qregs": [
+      [
+        "q",
+        8
+      ]
+    ],
+    "qubits": 8
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        6
+      ]
+    ],
+    "family": "qec",
+    "name": "steane_separate",
+    "qregs": [
+      [
+        "q",
+        13
+      ]
+    ],
+    "qubits": 13
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        6
+      ]
+    ],
+    "family": "qec",
+    "name": "steane_syndrome",
+    "qregs": [
+      [
+        "q",
+        8
+      ]
+    ],
+    "qubits": 8
+  },
+  {
+    "cregs": [],
+    "family": "protocol",
+    "name": "bb84_preparation",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "protocol",
+    "name": "bb84_transmission",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "protocol",
+    "name": "bb84_intercept_example",
+    "qregs": [
+      [
+        "q",
+        1
+      ]
+    ],
+    "qubits": 1
+  },
+  {
+    "cregs": [],
+    "family": "protocol",
+    "name": "e91_pair",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "protocol",
+    "name": "e91_settings",
+    "qregs": [
+      [
+        "q",
+        2
+      ]
+    ],
+    "qubits": 2
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "network",
+    "name": "teleport_bell_reference",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "network",
+    "name": "swap_remote_pair",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  },
+  {
+    "cregs": [
+      [
+        "c",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "steane_flag_probe",
+    "qregs": [
+      [
+        "q",
+        9
+      ]
+    ],
+    "qubits": 9
+  },
+  {
+    "cregs": [
+      [
+        "syn",
+        2
+      ],
+      [
+        "syn1",
+        2
+      ],
+      [
+        "syn2",
+        2
+      ]
+    ],
+    "family": "qec",
+    "name": "bit_repeat_measurement",
+    "qregs": [
+      [
+        "q",
+        4
+      ]
+    ],
+    "qubits": 4
+  }
+]

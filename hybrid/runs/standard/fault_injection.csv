@@ -1,0 +1,29 @@
+code,fault,measurements,residual_syndrome,bell_fidelity
+bit,clean,00 00,0,1.0
+bit,single,00 01,0,1.0
+bit,two_data,00 10,0,0.0
+bit,readout_flip,01 01,1,0.0
+bit,ancilla_hook,00 00,0,0.0
+bit,bad_command,10 01,2,0.0
+bit,three_readouts,00 00 00 01,0,1.0
+phase,clean,00 00,0,1.0000000000000002
+phase,single,00 01,0,1.0000000000000002
+phase,two_data,00 10,0,5.033934234041929e-33
+phase,readout_flip,01 01,1,5.033934234041929e-33
+phase,ancilla_hook,00 00,0,0.0
+phase,bad_command,10 01,2,5.033934234041929e-33
+phase,three_readouts,00 00 00 01,0,1.0000000000000002
+shor,clean,00000000 00000000,0,1.0000000000000002
+shor,single,00000000 00000001,0,1.0000000000000002
+shor,two_data,00000000 00000010,0,0.0
+shor,readout_flip,00000001 00000001,1,0.0
+shor,ancilla_hook,00000000 01000000,0,1.0000000000000002
+shor,bad_command,00000010 00000001,2,0.0
+shor,three_readouts,00000000 00000000 00000000 00000001,0,1.0000000000000002
+steane,clean,000000 000000,0,1.0
+steane,single,000000 000001,0,1.0
+steane,two_data,000000 000011,0,0.0
+steane,readout_flip,000001 000001,1,1.0
+steane,ancilla_hook,000000 001000,0,1.0
+steane,bad_command,000011 000001,3,1.0
+steane,three_readouts,000000 000000 000000 000001,0,1.0

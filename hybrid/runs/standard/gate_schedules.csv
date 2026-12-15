@@ -1,0 +1,1060 @@
+circuit,step,gate,qubits,cbits,parameters,guard
+gate_x,1,x,0,,,always
+gate_y,1,y,0,,,always
+gate_z,1,z,0,,,always
+gate_h,1,h,0,,,always
+gate_cx,1,cx,0 1,,,always
+gate_cz,1,cz,0 1,,,always
+gate_ccx,1,ccx,0 1 2,,,always
+gate_swap,1,swap,0 1,,,always
+gate_cswap,1,cswap,0 1 2,,,always
+gate_ch,1,ch,0 1,,,always
+uncompute_and,1,ccx,0 1 2,,,always
+uncompute_and,2,cx,2 3,,,always
+uncompute_and,3,ccx,0 1 2,,,always
+and3_direct,1,mcx,0 1 2 3,,,always
+and3_clean,1,ccx,0 1 4,,,always
+and3_clean,2,ccx,4 2 3,,,always
+and3_clean,3,ccx,0 1 4,,,always
+and3_borrowed,1,ccx,4 2 3,,,always
+and3_borrowed,2,ccx,0 1 4,,,always
+and3_borrowed,3,ccx,4 2 3,,,always
+and3_borrowed,4,ccx,0 1 4,,,always
+hamming_encode,1,cx,0 4,,,always
+hamming_encode,2,cx,1 4,,,always
+hamming_encode,3,cx,3 4,,,always
+hamming_encode,4,cx,0 5,,,always
+hamming_encode,5,cx,2 5,,,always
+hamming_encode,6,cx,3 5,,,always
+hamming_encode,7,cx,1 6,,,always
+hamming_encode,8,cx,2 6,,,always
+hamming_encode,9,cx,3 6,,,always
+hamming_correct,1,cx,0 7,,,always
+hamming_correct,2,cx,1 7,,,always
+hamming_correct,3,cx,3 7,,,always
+hamming_correct,4,cx,4 7,,,always
+hamming_correct,5,cx,0 8,,,always
+hamming_correct,6,cx,2 8,,,always
+hamming_correct,7,cx,3 8,,,always
+hamming_correct,8,cx,5 8,,,always
+hamming_correct,9,cx,1 9,,,always
+hamming_correct,10,cx,2 9,,,always
+hamming_correct,11,cx,3 9,,,always
+hamming_correct,12,cx,6 9,,,always
+hamming_correct,13,x,9,,,always
+hamming_correct,14,ccx,7 8 21,,,always
+hamming_correct,15,ccx,21 9 10,,,always
+hamming_correct,16,ccx,7 8 21,,,always
+hamming_correct,17,x,9,,,always
+hamming_correct,18,x,8,,,always
+hamming_correct,19,ccx,7 8 21,,,always
+hamming_correct,20,ccx,21 9 11,,,always
+hamming_correct,21,ccx,7 8 21,,,always
+hamming_correct,22,x,8,,,always
+hamming_correct,23,x,7,,,always
+hamming_correct,24,ccx,7 8 21,,,always
+hamming_correct,25,ccx,21 9 12,,,always
+hamming_correct,26,ccx,7 8 21,,,always
+hamming_correct,27,x,7,,,always
+hamming_correct,28,ccx,7 8 21,,,always
+hamming_correct,29,ccx,21 9 13,,,always
+hamming_correct,30,ccx,7 8 21,,,always
+hamming_correct,31,x,8,,,always
+hamming_correct,32,x,9,,,always
+hamming_correct,33,ccx,7 8 21,,,always
+hamming_correct,34,ccx,21 9 14,,,always
+hamming_correct,35,ccx,7 8 21,,,always
+hamming_correct,36,x,8,,,always
+hamming_correct,37,x,9,,,always
+hamming_correct,38,x,7,,,always
+hamming_correct,39,x,9,,,always
+hamming_correct,40,ccx,7 8 21,,,always
+hamming_correct,41,ccx,21 9 15,,,always
+hamming_correct,42,ccx,7 8 21,,,always
+hamming_correct,43,x,7,,,always
+hamming_correct,44,x,9,,,always
+hamming_correct,45,x,7,,,always
+hamming_correct,46,x,8,,,always
+hamming_correct,47,ccx,7 8 21,,,always
+hamming_correct,48,ccx,21 9 16,,,always
+hamming_correct,49,ccx,7 8 21,,,always
+hamming_correct,50,x,7,,,always
+hamming_correct,51,x,8,,,always
+hamming_correct,52,cx,0 17,,,always
+hamming_correct,53,cx,10 17,,,always
+hamming_correct,54,cx,1 18,,,always
+hamming_correct,55,cx,11 18,,,always
+hamming_correct,56,cx,2 19,,,always
+hamming_correct,57,cx,12 19,,,always
+hamming_correct,58,cx,3 20,,,always
+hamming_correct,59,cx,13 20,,,always
+secded_encode,1,cx,0 4,,,always
+secded_encode,2,cx,1 4,,,always
+secded_encode,3,cx,3 4,,,always
+secded_encode,4,cx,0 5,,,always
+secded_encode,5,cx,2 5,,,always
+secded_encode,6,cx,3 5,,,always
+secded_encode,7,cx,1 6,,,always
+secded_encode,8,cx,2 6,,,always
+secded_encode,9,cx,3 6,,,always
+secded_encode,10,cx,0 7,,,always
+secded_encode,11,cx,1 7,,,always
+secded_encode,12,cx,2 7,,,always
+secded_encode,13,cx,3 7,,,always
+secded_encode,14,cx,4 7,,,always
+secded_encode,15,cx,5 7,,,always
+secded_encode,16,cx,6 7,,,always
+secded_correct,1,cx,0 8,,,always
+secded_correct,2,cx,1 8,,,always
+secded_correct,3,cx,3 8,,,always
+secded_correct,4,cx,4 8,,,always
+secded_correct,5,cx,0 9,,,always
+secded_correct,6,cx,2 9,,,always
+secded_correct,7,cx,3 9,,,always
+secded_correct,8,cx,5 9,,,always
+secded_correct,9,cx,1 10,,,always
+secded_correct,10,cx,2 10,,,always
+secded_correct,11,cx,3 10,,,always
+secded_correct,12,cx,6 10,,,always
+secded_correct,13,cx,0 11,,,always
+secded_correct,14,cx,1 11,,,always
+secded_correct,15,cx,2 11,,,always
+secded_correct,16,cx,3 11,,,always
+secded_correct,17,cx,4 11,,,always
+secded_correct,18,cx,5 11,,,always
+secded_correct,19,cx,6 11,,,always
+secded_correct,20,cx,7 11,,,always
+secded_correct,21,x,10,,,always
+secded_correct,22,ccx,8 9 24,,,always
+secded_correct,23,ccx,24 10 25,,,always
+secded_correct,24,ccx,25 11 12,,,always
+secded_correct,25,ccx,24 10 25,,,always
+secded_correct,26,ccx,8 9 24,,,always
+secded_correct,27,x,10,,,always
+secded_correct,28,x,9,,,always
+secded_correct,29,ccx,8 9 24,,,always
+secded_correct,30,ccx,24 10 25,,,always
+secded_correct,31,ccx,25 11 13,,,always
+secded_correct,32,ccx,24 10 25,,,always
+secded_correct,33,ccx,8 9 24,,,always
+secded_correct,34,x,9,,,always
+secded_correct,35,x,8,,,always
+secded_correct,36,ccx,8 9 24,,,always
+secded_correct,37,ccx,24 10 25,,,always
+secded_correct,38,ccx,25 11 14,,,always
+secded_correct,39,ccx,24 10 25,,,always
+secded_correct,40,ccx,8 9 24,,,always
+secded_correct,41,x,8,,,always
+secded_correct,42,ccx,8 9 24,,,always
+secded_correct,43,ccx,24 10 25,,,always
+secded_correct,44,ccx,25 11 15,,,always
+secded_correct,45,ccx,24 10 25,,,always
+secded_correct,46,ccx,8 9 24,,,always
+secded_correct,47,x,9,,,always
+secded_correct,48,x,10,,,always
+secded_correct,49,ccx,8 9 24,,,always
+secded_correct,50,ccx,24 10 25,,,always
+secded_correct,51,ccx,25 11 16,,,always
+secded_correct,52,ccx,24 10 25,,,always
+secded_correct,53,ccx,8 9 24,,,always
+secded_correct,54,x,9,,,always
+secded_correct,55,x,10,,,always
+secded_correct,56,x,8,,,always
+secded_correct,57,x,10,,,always
+secded_correct,58,ccx,8 9 24,,,always
+secded_correct,59,ccx,24 10 25,,,always
+secded_correct,60,ccx,25 11 17,,,always
+secded_correct,61,ccx,24 10 25,,,always
+secded_correct,62,ccx,8 9 24,,,always
+secded_correct,63,x,8,,,always
+secded_correct,64,x,10,,,always
+secded_correct,65,x,8,,,always
+secded_correct,66,x,9,,,always
+secded_correct,67,ccx,8 9 24,,,always
+secded_correct,68,ccx,24 10 25,,,always
+secded_correct,69,ccx,25 11 18,,,always
+secded_correct,70,ccx,24 10 25,,,always
+secded_correct,71,ccx,8 9 24,,,always
+secded_correct,72,x,8,,,always
+secded_correct,73,x,9,,,always
+secded_correct,74,x,8,,,always
+secded_correct,75,x,9,,,always
+secded_correct,76,x,10,,,always
+secded_correct,77,ccx,8 9 24,,,always
+secded_correct,78,ccx,24 10 25,,,always
+secded_correct,79,ccx,25 11 19,,,always
+secded_correct,80,ccx,24 10 25,,,always
+secded_correct,81,ccx,8 9 24,,,always
+secded_correct,82,x,8,,,always
+secded_correct,83,x,9,,,always
+secded_correct,84,x,10,,,always
+secded_correct,85,cx,0 20,,,always
+secded_correct,86,cx,12 20,,,always
+secded_correct,87,cx,1 21,,,always
+secded_correct,88,cx,13 21,,,always
+secded_correct,89,cx,2 22,,,always
+secded_correct,90,cx,14 22,,,always
+secded_correct,91,cx,3 23,,,always
+secded_correct,92,cx,15 23,,,always
+bit_encoder,1,cx,0 1,,,always
+bit_encoder,2,cx,0 2,,,always
+bit_decoder,1,cx,0 2,,,always
+bit_decoder,2,cx,0 1,,,always
+bit_reused,1,ry,0,,1.0471975511965976,always
+bit_reused,2,rz,0,,0.37,always
+bit_reused,3,cx,0 1,,,always
+bit_reused,4,cx,0 2,,,always
+bit_reused,5,x,0,,,always
+bit_reused,6,reset,3,,,always
+bit_reused,7,cx,0 3,,,always
+bit_reused,8,cx,1 3,,,always
+bit_reused,9,measure,3,0,,always
+bit_reused,10,reset,3,,,always
+bit_reused,11,cx,1 3,,,always
+bit_reused,12,cx,2 3,,,always
+bit_reused,13,measure,3,1,,always
+bit_reused,14.1,x,0,,,syn == 1
+bit_reused,15.1,x,1,,,syn == 3
+bit_reused,16.1,x,2,,,syn == 2
+bit_reused,17,cx,0 2,,,always
+bit_reused,18,cx,0 1,,,always
+bit_separate,1,ry,0,,1.0471975511965976,always
+bit_separate,2,rz,0,,0.37,always
+bit_separate,3,cx,0 1,,,always
+bit_separate,4,cx,0 2,,,always
+bit_separate,5,x,0,,,always
+bit_separate,6,reset,3,,,always
+bit_separate,7,cx,0 3,,,always
+bit_separate,8,cx,1 3,,,always
+bit_separate,9,measure,3,0,,always
+bit_separate,10,reset,4,,,always
+bit_separate,11,cx,1 4,,,always
+bit_separate,12,cx,2 4,,,always
+bit_separate,13,measure,4,1,,always
+bit_separate,14.1,x,0,,,syn == 1
+bit_separate,15.1,x,1,,,syn == 3
+bit_separate,16.1,x,2,,,syn == 2
+bit_separate,17,cx,0 2,,,always
+bit_separate,18,cx,0 1,,,always
+bit_syndrome,1,reset,3,,,always
+bit_syndrome,2,cx,0 3,,,always
+bit_syndrome,3,cx,1 3,,,always
+bit_syndrome,4,measure,3,0,,always
+bit_syndrome,5,reset,3,,,always
+bit_syndrome,6,cx,1 3,,,always
+bit_syndrome,7,cx,2 3,,,always
+bit_syndrome,8,measure,3,1,,always
+phase_encoder,1,cx,0 1,,,always
+phase_encoder,2,cx,0 2,,,always
+phase_encoder,3,h,0,,,always
+phase_encoder,4,h,1,,,always
+phase_encoder,5,h,2,,,always
+phase_decoder,1,h,2,,,always
+phase_decoder,2,h,1,,,always
+phase_decoder,3,h,0,,,always
+phase_decoder,4,cx,0 2,,,always
+phase_decoder,5,cx,0 1,,,always
+phase_reused,1,ry,0,,1.0471975511965976,always
+phase_reused,2,rz,0,,0.37,always
+phase_reused,3,cx,0 1,,,always
+phase_reused,4,cx,0 2,,,always
+phase_reused,5,h,0,,,always
+phase_reused,6,h,1,,,always
+phase_reused,7,h,2,,,always
+phase_reused,8,z,0,,,always
+phase_reused,9,reset,3,,,always
+phase_reused,10,h,3,,,always
+phase_reused,11,cx,3 0,,,always
+phase_reused,12,cx,3 1,,,always
+phase_reused,13,h,3,,,always
+phase_reused,14,measure,3,0,,always
+phase_reused,15,reset,3,,,always
+phase_reused,16,h,3,,,always
+phase_reused,17,cx,3 1,,,always
+phase_reused,18,cx,3 2,,,always
+phase_reused,19,h,3,,,always
+phase_reused,20,measure,3,1,,always
+phase_reused,21.1,z,0,,,syn == 1
+phase_reused,22.1,z,1,,,syn == 3
+phase_reused,23.1,z,2,,,syn == 2
+phase_reused,24,h,2,,,always
+phase_reused,25,h,1,,,always
+phase_reused,26,h,0,,,always
+phase_reused,27,cx,0 2,,,always
+phase_reused,28,cx,0 1,,,always
+phase_separate,1,ry,0,,1.0471975511965976,always
+phase_separate,2,rz,0,,0.37,always
+phase_separate,3,cx,0 1,,,always
+phase_separate,4,cx,0 2,,,always
+phase_separate,5,h,0,,,always
+phase_separate,6,h,1,,,always
+phase_separate,7,h,2,,,always
+phase_separate,8,z,0,,,always
+phase_separate,9,reset,3,,,always
+phase_separate,10,h,3,,,always
+phase_separate,11,cx,3 0,,,always
+phase_separate,12,cx,3 1,,,always
+phase_separate,13,h,3,,,always
+phase_separate,14,measure,3,0,,always
+phase_separate,15,reset,4,,,always
+phase_separate,16,h,4,,,always
+phase_separate,17,cx,4 1,,,always
+phase_separate,18,cx,4 2,,,always
+phase_separate,19,h,4,,,always
+phase_separate,20,measure,4,1,,always
+phase_separate,21.1,z,0,,,syn == 1
+phase_separate,22.1,z,1,,,syn == 3
+phase_separate,23.1,z,2,,,syn == 2
+phase_separate,24,h,2,,,always
+phase_separate,25,h,1,,,always
+phase_separate,26,h,0,,,always
+phase_separate,27,cx,0 2,,,always
+phase_separate,28,cx,0 1,,,always
+phase_syndrome,1,reset,3,,,always
+phase_syndrome,2,h,3,,,always
+phase_syndrome,3,cx,3 0,,,always
+phase_syndrome,4,cx,3 1,,,always
+phase_syndrome,5,h,3,,,always
+phase_syndrome,6,measure,3,0,,always
+phase_syndrome,7,reset,3,,,always
+phase_syndrome,8,h,3,,,always
+phase_syndrome,9,cx,3 1,,,always
+phase_syndrome,10,cx,3 2,,,always
+phase_syndrome,11,h,3,,,always
+phase_syndrome,12,measure,3,1,,always
+shor_encoder,1,cx,0 3,,,always
+shor_encoder,2,cx,0 6,,,always
+shor_encoder,3,h,0,,,always
+shor_encoder,4,cx,0 1,,,always
+shor_encoder,5,cx,0 2,,,always
+shor_encoder,6,h,3,,,always
+shor_encoder,7,cx,3 4,,,always
+shor_encoder,8,cx,3 5,,,always
+shor_encoder,9,h,6,,,always
+shor_encoder,10,cx,6 7,,,always
+shor_encoder,11,cx,6 8,,,always
+shor_decoder,1,cx,6 8,,,always
+shor_decoder,2,cx,6 7,,,always
+shor_decoder,3,h,6,,,always
+shor_decoder,4,cx,3 5,,,always
+shor_decoder,5,cx,3 4,,,always
+shor_decoder,6,h,3,,,always
+shor_decoder,7,cx,0 2,,,always
+shor_decoder,8,cx,0 1,,,always
+shor_decoder,9,h,0,,,always
+shor_decoder,10,cx,0 6,,,always
+shor_decoder,11,cx,0 3,,,always
+shor_reused,1,ry,0,,1.0471975511965976,always
+shor_reused,2,rz,0,,0.37,always
+shor_reused,3,cx,0 3,,,always
+shor_reused,4,cx,0 6,,,always
+shor_reused,5,h,0,,,always
+shor_reused,6,cx,0 1,,,always
+shor_reused,7,cx,0 2,,,always
+shor_reused,8,h,3,,,always
+shor_reused,9,cx,3 4,,,always
+shor_reused,10,cx,3 5,,,always
+shor_reused,11,h,6,,,always
+shor_reused,12,cx,6 7,,,always
+shor_reused,13,cx,6 8,,,always
+shor_reused,14,x,0,,,always
+shor_reused,15,reset,9,,,always
+shor_reused,16,cx,0 9,,,always
+shor_reused,17,cx,1 9,,,always
+shor_reused,18,measure,9,0,,always
+shor_reused,19,reset,9,,,always
+shor_reused,20,cx,1 9,,,always
+shor_reused,21,cx,2 9,,,always
+shor_reused,22,measure,9,1,,always
+shor_reused,23,reset,9,,,always
+shor_reused,24,cx,3 9,,,always
+shor_reused,25,cx,4 9,,,always
+shor_reused,26,measure,9,2,,always
+shor_reused,27,reset,9,,,always
+shor_reused,28,cx,4 9,,,always
+shor_reused,29,cx,5 9,,,always
+shor_reused,30,measure,9,3,,always
+shor_reused,31,reset,9,,,always
+shor_reused,32,cx,6 9,,,always
+shor_reused,33,cx,7 9,,,always
+shor_reused,34,measure,9,4,,always
+shor_reused,35,reset,9,,,always
+shor_reused,36,cx,7 9,,,always
+shor_reused,37,cx,8 9,,,always
+shor_reused,38,measure,9,5,,always
+shor_reused,39,reset,9,,,always
+shor_reused,40,h,9,,,always
+shor_reused,41,cx,9 0,,,always
+shor_reused,42,cx,9 1,,,always
+shor_reused,43,cx,9 2,,,always
+shor_reused,44,cx,9 3,,,always
+shor_reused,45,cx,9 4,,,always
+shor_reused,46,cx,9 5,,,always
+shor_reused,47,h,9,,,always
+shor_reused,48,measure,9,6,,always
+shor_reused,49,reset,9,,,always
+shor_reused,50,h,9,,,always
+shor_reused,51,cx,9 3,,,always
+shor_reused,52,cx,9 4,,,always
+shor_reused,53,cx,9 5,,,always
+shor_reused,54,cx,9 6,,,always
+shor_reused,55,cx,9 7,,,always
+shor_reused,56,cx,9 8,,,always
+shor_reused,57,h,9,,,always
+shor_reused,58,measure,9,7,,always
+shor_reused,59.1,x,0,,,syn == 1
+shor_reused,60.1,x,1,,,syn == 3
+shor_reused,61.1,x,2,,,syn == 2
+shor_reused,62.1,x,3,,,syn == 4
+shor_reused,63.1,x,4,,,syn == 12
+shor_reused,64.1,x,5,,,syn == 8
+shor_reused,65.1,x,6,,,syn == 16
+shor_reused,66.1,x,7,,,syn == 48
+shor_reused,67.1,x,8,,,syn == 32
+shor_reused,68.1,y,0,,,syn == 65
+shor_reused,69.1,y,1,,,syn == 67
+shor_reused,70.1,y,2,,,syn == 66
+shor_reused,71.1,y,3,,,syn == 196
+shor_reused,72.1,y,4,,,syn == 204
+shor_reused,73.1,y,5,,,syn == 200
+shor_reused,74.1,y,6,,,syn == 144
+shor_reused,75.1,y,7,,,syn == 176
+shor_reused,76.1,y,8,,,syn == 160
+shor_reused,77.1,z,0,,,syn == 64
+shor_reused,78.1,z,3,,,syn == 192
+shor_reused,79.1,z,6,,,syn == 128
+shor_reused,80,cx,6 8,,,always
+shor_reused,81,cx,6 7,,,always
+shor_reused,82,h,6,,,always
+shor_reused,83,cx,3 5,,,always
+shor_reused,84,cx,3 4,,,always
+shor_reused,85,h,3,,,always
+shor_reused,86,cx,0 2,,,always
+shor_reused,87,cx,0 1,,,always
+shor_reused,88,h,0,,,always
+shor_reused,89,cx,0 6,,,always
+shor_reused,90,cx,0 3,,,always
+shor_separate,1,ry,0,,1.0471975511965976,always
+shor_separate,2,rz,0,,0.37,always
+shor_separate,3,cx,0 3,,,always
+shor_separate,4,cx,0 6,,,always
+shor_separate,5,h,0,,,always
+shor_separate,6,cx,0 1,,,always
+shor_separate,7,cx,0 2,,,always
+shor_separate,8,h,3,,,always
+shor_separate,9,cx,3 4,,,always
+shor_separate,10,cx,3 5,,,always
+shor_separate,11,h,6,,,always
+shor_separate,12,cx,6 7,,,always
+shor_separate,13,cx,6 8,,,always
+shor_separate,14,x,0,,,always
+shor_separate,15,reset,9,,,always
+shor_separate,16,cx,0 9,,,always
+shor_separate,17,cx,1 9,,,always
+shor_separate,18,measure,9,0,,always
+shor_separate,19,reset,10,,,always
+shor_separate,20,cx,1 10,,,always
+shor_separate,21,cx,2 10,,,always
+shor_separate,22,measure,10,1,,always
+shor_separate,23,reset,11,,,always
+shor_separate,24,cx,3 11,,,always
+shor_separate,25,cx,4 11,,,always
+shor_separate,26,measure,11,2,,always
+shor_separate,27,reset,12,,,always
+shor_separate,28,cx,4 12,,,always
+shor_separate,29,cx,5 12,,,always
+shor_separate,30,measure,12,3,,always
+shor_separate,31,reset,13,,,always
+shor_separate,32,cx,6 13,,,always
+shor_separate,33,cx,7 13,,,always
+shor_separate,34,measure,13,4,,always
+shor_separate,35,reset,14,,,always
+shor_separate,36,cx,7 14,,,always
+shor_separate,37,cx,8 14,,,always
+shor_separate,38,measure,14,5,,always
+shor_separate,39,reset,15,,,always
+shor_separate,40,h,15,,,always
+shor_separate,41,cx,15 0,,,always
+shor_separate,42,cx,15 1,,,always
+shor_separate,43,cx,15 2,,,always
+shor_separate,44,cx,15 3,,,always
+shor_separate,45,cx,15 4,,,always
+shor_separate,46,cx,15 5,,,always
+shor_separate,47,h,15,,,always
+shor_separate,48,measure,15,6,,always
+shor_separate,49,reset,16,,,always
+shor_separate,50,h,16,,,always
+shor_separate,51,cx,16 3,,,always
+shor_separate,52,cx,16 4,,,always
+shor_separate,53,cx,16 5,,,always
+shor_separate,54,cx,16 6,,,always
+shor_separate,55,cx,16 7,,,always
+shor_separate,56,cx,16 8,,,always
+shor_separate,57,h,16,,,always
+shor_separate,58,measure,16,7,,always
+shor_separate,59.1,x,0,,,syn == 1
+shor_separate,60.1,x,1,,,syn == 3
+shor_separate,61.1,x,2,,,syn == 2
+shor_separate,62.1,x,3,,,syn == 4
+shor_separate,63.1,x,4,,,syn == 12
+shor_separate,64.1,x,5,,,syn == 8
+shor_separate,65.1,x,6,,,syn == 16
+shor_separate,66.1,x,7,,,syn == 48
+shor_separate,67.1,x,8,,,syn == 32
+shor_separate,68.1,y,0,,,syn == 65
+shor_separate,69.1,y,1,,,syn == 67
+shor_separate,70.1,y,2,,,syn == 66
+shor_separate,71.1,y,3,,,syn == 196
+shor_separate,72.1,y,4,,,syn == 204
+shor_separate,73.1,y,5,,,syn == 200
+shor_separate,74.1,y,6,,,syn == 144
+shor_separate,75.1,y,7,,,syn == 176
+shor_separate,76.1,y,8,,,syn == 160
+shor_separate,77.1,z,0,,,syn == 64
+shor_separate,78.1,z,3,,,syn == 192
+shor_separate,79.1,z,6,,,syn == 128
+shor_separate,80,cx,6 8,,,always
+shor_separate,81,cx,6 7,,,always
+shor_separate,82,h,6,,,always
+shor_separate,83,cx,3 5,,,always
+shor_separate,84,cx,3 4,,,always
+shor_separate,85,h,3,,,always
+shor_separate,86,cx,0 2,,,always
+shor_separate,87,cx,0 1,,,always
+shor_separate,88,h,0,,,always
+shor_separate,89,cx,0 6,,,always
+shor_separate,90,cx,0 3,,,always
+shor_syndrome,1,reset,9,,,always
+shor_syndrome,2,cx,0 9,,,always
+shor_syndrome,3,cx,1 9,,,always
+shor_syndrome,4,measure,9,0,,always
+shor_syndrome,5,reset,9,,,always
+shor_syndrome,6,cx,1 9,,,always
+shor_syndrome,7,cx,2 9,,,always
+shor_syndrome,8,measure,9,1,,always
+shor_syndrome,9,reset,9,,,always
+shor_syndrome,10,cx,3 9,,,always
+shor_syndrome,11,cx,4 9,,,always
+shor_syndrome,12,measure,9,2,,always
+shor_syndrome,13,reset,9,,,always
+shor_syndrome,14,cx,4 9,,,always
+shor_syndrome,15,cx,5 9,,,always
+shor_syndrome,16,measure,9,3,,always
+shor_syndrome,17,reset,9,,,always
+shor_syndrome,18,cx,6 9,,,always
+shor_syndrome,19,cx,7 9,,,always
+shor_syndrome,20,measure,9,4,,always
+shor_syndrome,21,reset,9,,,always
+shor_syndrome,22,cx,7 9,,,always
+shor_syndrome,23,cx,8 9,,,always
+shor_syndrome,24,measure,9,5,,always
+shor_syndrome,25,reset,9,,,always
+shor_syndrome,26,h,9,,,always
+shor_syndrome,27,cx,9 0,,,always
+shor_syndrome,28,cx,9 1,,,always
+shor_syndrome,29,cx,9 2,,,always
+shor_syndrome,30,cx,9 3,,,always
+shor_syndrome,31,cx,9 4,,,always
+shor_syndrome,32,cx,9 5,,,always
+shor_syndrome,33,h,9,,,always
+shor_syndrome,34,measure,9,6,,always
+shor_syndrome,35,reset,9,,,always
+shor_syndrome,36,h,9,,,always
+shor_syndrome,37,cx,9 3,,,always
+shor_syndrome,38,cx,9 4,,,always
+shor_syndrome,39,cx,9 5,,,always
+shor_syndrome,40,cx,9 6,,,always
+shor_syndrome,41,cx,9 7,,,always
+shor_syndrome,42,cx,9 8,,,always
+shor_syndrome,43,h,9,,,always
+shor_syndrome,44,measure,9,7,,always
+steane_encoder,1,h,1,,,always
+steane_encoder,2,h,2,,,always
+steane_encoder,3,h,3,,,always
+steane_encoder,4,cx,6 5,,,always
+steane_encoder,5,cx,6 4,,,always
+steane_encoder,6,cx,6 3,,,always
+steane_encoder,7,cx,6 2,,,always
+steane_encoder,8,cx,6 1,,,always
+steane_encoder,9,cx,5 6,,,always
+steane_encoder,10,cx,5 3,,,always
+steane_encoder,11,cx,5 1,,,always
+steane_encoder,12,cx,5 0,,,always
+steane_encoder,13,cx,4 6,,,always
+steane_encoder,14,cx,4 3,,,always
+steane_encoder,15,cx,4 2,,,always
+steane_encoder,16,cx,4 0,,,always
+steane_encoder,17,swap,4 5,,,always
+steane_encoder,18,cx,3 6,,,always
+steane_encoder,19,cx,3 5,,,always
+steane_encoder,20,cx,3 4,,,always
+steane_encoder,21,cx,2 6,,,always
+steane_encoder,22,cx,2 3,,,always
+steane_encoder,23,cx,2 1,,,always
+steane_encoder,24,cx,2 0,,,always
+steane_encoder,25,cx,1 5,,,always
+steane_encoder,26,cx,1 3,,,always
+steane_encoder,27,cx,1 0,,,always
+steane_encoder,28,cx,0 6,,,always
+steane_encoder,29,cx,0 5,,,always
+steane_encoder,30,cx,0 4,,,always
+steane_encoder,31,cx,0 3,,,always
+steane_encoder,32,cx,0 2,,,always
+steane_encoder,33,cx,0 1,,,always
+steane_decoder,1,cx,0 1,,,always
+steane_decoder,2,cx,0 2,,,always
+steane_decoder,3,cx,0 3,,,always
+steane_decoder,4,cx,0 4,,,always
+steane_decoder,5,cx,0 5,,,always
+steane_decoder,6,cx,0 6,,,always
+steane_decoder,7,cx,1 0,,,always
+steane_decoder,8,cx,1 3,,,always
+steane_decoder,9,cx,1 5,,,always
+steane_decoder,10,cx,2 0,,,always
+steane_decoder,11,cx,2 1,,,always
+steane_decoder,12,cx,2 3,,,always
+steane_decoder,13,cx,2 6,,,always
+steane_decoder,14,cx,3 4,,,always
+steane_decoder,15,cx,3 5,,,always
+steane_decoder,16,cx,3 6,,,always
+steane_decoder,17,swap,4 5,,,always
+steane_decoder,18,cx,4 0,,,always
+steane_decoder,19,cx,4 2,,,always
+steane_decoder,20,cx,4 3,,,always
+steane_decoder,21,cx,4 6,,,always
+steane_decoder,22,cx,5 0,,,always
+steane_decoder,23,cx,5 1,,,always
+steane_decoder,24,cx,5 3,,,always
+steane_decoder,25,cx,5 6,,,always
+steane_decoder,26,cx,6 1,,,always
+steane_decoder,27,cx,6 2,,,always
+steane_decoder,28,cx,6 3,,,always
+steane_decoder,29,cx,6 4,,,always
+steane_decoder,30,cx,6 5,,,always
+steane_decoder,31,h,3,,,always
+steane_decoder,32,h,2,,,always
+steane_decoder,33,h,1,,,always
+steane_reused,1,ry,0,,1.0471975511965976,always
+steane_reused,2,rz,0,,0.37,always
+steane_reused,3,h,1,,,always
+steane_reused,4,h,2,,,always
+steane_reused,5,h,3,,,always
+steane_reused,6,cx,6 5,,,always
+steane_reused,7,cx,6 4,,,always
+steane_reused,8,cx,6 3,,,always
+steane_reused,9,cx,6 2,,,always
+steane_reused,10,cx,6 1,,,always
+steane_reused,11,cx,5 6,,,always
+steane_reused,12,cx,5 3,,,always
+steane_reused,13,cx,5 1,,,always
+steane_reused,14,cx,5 0,,,always
+steane_reused,15,cx,4 6,,,always
+steane_reused,16,cx,4 3,,,always
+steane_reused,17,cx,4 2,,,always
+steane_reused,18,cx,4 0,,,always
+steane_reused,19,swap,4 5,,,always
+steane_reused,20,cx,3 6,,,always
+steane_reused,21,cx,3 5,,,always
+steane_reused,22,cx,3 4,,,always
+steane_reused,23,cx,2 6,,,always
+steane_reused,24,cx,2 3,,,always
+steane_reused,25,cx,2 1,,,always
+steane_reused,26,cx,2 0,,,always
+steane_reused,27,cx,1 5,,,always
+steane_reused,28,cx,1 3,,,always
+steane_reused,29,cx,1 0,,,always
+steane_reused,30,cx,0 6,,,always
+steane_reused,31,cx,0 5,,,always
+steane_reused,32,cx,0 4,,,always
+steane_reused,33,cx,0 3,,,always
+steane_reused,34,cx,0 2,,,always
+steane_reused,35,cx,0 1,,,always
+steane_reused,36,x,0,,,always
+steane_reused,37,reset,7,,,always
+steane_reused,38,cx,0 7,,,always
+steane_reused,39,cx,2 7,,,always
+steane_reused,40,cx,4 7,,,always
+steane_reused,41,cx,6 7,,,always
+steane_reused,42,measure,7,0,,always
+steane_reused,43,reset,7,,,always
+steane_reused,44,cx,1 7,,,always
+steane_reused,45,cx,2 7,,,always
+steane_reused,46,cx,5 7,,,always
+steane_reused,47,cx,6 7,,,always
+steane_reused,48,measure,7,1,,always
+steane_reused,49,reset,7,,,always
+steane_reused,50,cx,3 7,,,always
+steane_reused,51,cx,4 7,,,always
+steane_reused,52,cx,5 7,,,always
+steane_reused,53,cx,6 7,,,always
+steane_reused,54,measure,7,2,,always
+steane_reused,55,reset,7,,,always
+steane_reused,56,h,7,,,always
+steane_reused,57,cx,7 0,,,always
+steane_reused,58,cx,7 2,,,always
+steane_reused,59,cx,7 4,,,always
+steane_reused,60,cx,7 6,,,always
+steane_reused,61,h,7,,,always
+steane_reused,62,measure,7,3,,always
+steane_reused,63,reset,7,,,always
+steane_reused,64,h,7,,,always
+steane_reused,65,cx,7 1,,,always
+steane_reused,66,cx,7 2,,,always
+steane_reused,67,cx,7 5,,,always
+steane_reused,68,cx,7 6,,,always
+steane_reused,69,h,7,,,always
+steane_reused,70,measure,7,4,,always
+steane_reused,71,reset,7,,,always
+steane_reused,72,h,7,,,always
+steane_reused,73,cx,7 3,,,always
+steane_reused,74,cx,7 4,,,always
+steane_reused,75,cx,7 5,,,always
+steane_reused,76,cx,7 6,,,always
+steane_reused,77,h,7,,,always
+steane_reused,78,measure,7,5,,always
+steane_reused,79.1,x,0,,,syn == 1
+steane_reused,80.1,x,1,,,syn == 2
+steane_reused,81.1,x,2,,,syn == 3
+steane_reused,82.1,x,3,,,syn == 4
+steane_reused,83.1,x,4,,,syn == 5
+steane_reused,84.1,x,5,,,syn == 6
+steane_reused,85.1,x,6,,,syn == 7
+steane_reused,86.1,y,0,,,syn == 9
+steane_reused,87.1,y,1,,,syn == 18
+steane_reused,88.1,y,2,,,syn == 27
+steane_reused,89.1,y,3,,,syn == 36
+steane_reused,90.1,y,4,,,syn == 45
+steane_reused,91.1,y,5,,,syn == 54
+steane_reused,92.1,y,6,,,syn == 63
+steane_reused,93.1,z,0,,,syn == 8
+steane_reused,94.1,z,1,,,syn == 16
+steane_reused,95.1,z,2,,,syn == 24
+steane_reused,96.1,z,3,,,syn == 32
+steane_reused,97.1,z,4,,,syn == 40
+steane_reused,98.1,z,5,,,syn == 48
+steane_reused,99.1,z,6,,,syn == 56
+steane_reused,100,cx,0 1,,,always
+steane_reused,101,cx,0 2,,,always
+steane_reused,102,cx,0 3,,,always
+steane_reused,103,cx,0 4,,,always
+steane_reused,104,cx,0 5,,,always
+steane_reused,105,cx,0 6,,,always
+steane_reused,106,cx,1 0,,,always
+steane_reused,107,cx,1 3,,,always
+steane_reused,108,cx,1 5,,,always
+steane_reused,109,cx,2 0,,,always
+steane_reused,110,cx,2 1,,,always
+steane_reused,111,cx,2 3,,,always
+steane_reused,112,cx,2 6,,,always
+steane_reused,113,cx,3 4,,,always
+steane_reused,114,cx,3 5,,,always
+steane_reused,115,cx,3 6,,,always
+steane_reused,116,swap,4 5,,,always
+steane_reused,117,cx,4 0,,,always
+steane_reused,118,cx,4 2,,,always
+steane_reused,119,cx,4 3,,,always
+steane_reused,120,cx,4 6,,,always
+steane_reused,121,cx,5 0,,,always
+steane_reused,122,cx,5 1,,,always
+steane_reused,123,cx,5 3,,,always
+steane_reused,124,cx,5 6,,,always
+steane_reused,125,cx,6 1,,,always
+steane_reused,126,cx,6 2,,,always
+steane_reused,127,cx,6 3,,,always
+steane_reused,128,cx,6 4,,,always
+steane_reused,129,cx,6 5,,,always
+steane_reused,130,h,3,,,always
+steane_reused,131,h,2,,,always
+steane_reused,132,h,1,,,always
+steane_separate,1,ry,0,,1.0471975511965976,always
+steane_separate,2,rz,0,,0.37,always
+steane_separate,3,h,1,,,always
+steane_separate,4,h,2,,,always
+steane_separate,5,h,3,,,always
+steane_separate,6,cx,6 5,,,always
+steane_separate,7,cx,6 4,,,always
+steane_separate,8,cx,6 3,,,always
+steane_separate,9,cx,6 2,,,always
+steane_separate,10,cx,6 1,,,always
+steane_separate,11,cx,5 6,,,always
+steane_separate,12,cx,5 3,,,always
+steane_separate,13,cx,5 1,,,always
+steane_separate,14,cx,5 0,,,always
+steane_separate,15,cx,4 6,,,always
+steane_separate,16,cx,4 3,,,always
+steane_separate,17,cx,4 2,,,always
+steane_separate,18,cx,4 0,,,always
+steane_separate,19,swap,4 5,,,always
+steane_separate,20,cx,3 6,,,always
+steane_separate,21,cx,3 5,,,always
+steane_separate,22,cx,3 4,,,always
+steane_separate,23,cx,2 6,,,always
+steane_separate,24,cx,2 3,,,always
+steane_separate,25,cx,2 1,,,always
+steane_separate,26,cx,2 0,,,always
+steane_separate,27,cx,1 5,,,always
+steane_separate,28,cx,1 3,,,always
+steane_separate,29,cx,1 0,,,always
+steane_separate,30,cx,0 6,,,always
+steane_separate,31,cx,0 5,,,always
+steane_separate,32,cx,0 4,,,always
+steane_separate,33,cx,0 3,,,always
+steane_separate,34,cx,0 2,,,always
+steane_separate,35,cx,0 1,,,always
+steane_separate,36,x,0,,,always
+steane_separate,37,reset,7,,,always
+steane_separate,38,cx,0 7,,,always
+steane_separate,39,cx,2 7,,,always
+steane_separate,40,cx,4 7,,,always
+steane_separate,41,cx,6 7,,,always
+steane_separate,42,measure,7,0,,always
+steane_separate,43,reset,8,,,always
+steane_separate,44,cx,1 8,,,always
+steane_separate,45,cx,2 8,,,always
+steane_separate,46,cx,5 8,,,always
+steane_separate,47,cx,6 8,,,always
+steane_separate,48,measure,8,1,,always
+steane_separate,49,reset,9,,,always
+steane_separate,50,cx,3 9,,,always
+steane_separate,51,cx,4 9,,,always
+steane_separate,52,cx,5 9,,,always
+steane_separate,53,cx,6 9,,,always
+steane_separate,54,measure,9,2,,always
+steane_separate,55,reset,10,,,always
+steane_separate,56,h,10,,,always
+steane_separate,57,cx,10 0,,,always
+steane_separate,58,cx,10 2,,,always
+steane_separate,59,cx,10 4,,,always
+steane_separate,60,cx,10 6,,,always
+steane_separate,61,h,10,,,always
+steane_separate,62,measure,10,3,,always
+steane_separate,63,reset,11,,,always
+steane_separate,64,h,11,,,always
+steane_separate,65,cx,11 1,,,always
+steane_separate,66,cx,11 2,,,always
+steane_separate,67,cx,11 5,,,always
+steane_separate,68,cx,11 6,,,always
+steane_separate,69,h,11,,,always
+steane_separate,70,measure,11,4,,always
+steane_separate,71,reset,12,,,always
+steane_separate,72,h,12,,,always
+steane_separate,73,cx,12 3,,,always
+steane_separate,74,cx,12 4,,,always
+steane_separate,75,cx,12 5,,,always
+steane_separate,76,cx,12 6,,,always
+steane_separate,77,h,12,,,always
+steane_separate,78,measure,12,5,,always
+steane_separate,79.1,x,0,,,syn == 1
+steane_separate,80.1,x,1,,,syn == 2
+steane_separate,81.1,x,2,,,syn == 3
+steane_separate,82.1,x,3,,,syn == 4
+steane_separate,83.1,x,4,,,syn == 5
+steane_separate,84.1,x,5,,,syn == 6
+steane_separate,85.1,x,6,,,syn == 7
+steane_separate,86.1,y,0,,,syn == 9
+steane_separate,87.1,y,1,,,syn == 18
+steane_separate,88.1,y,2,,,syn == 27
+steane_separate,89.1,y,3,,,syn == 36
+steane_separate,90.1,y,4,,,syn == 45
+steane_separate,91.1,y,5,,,syn == 54
+steane_separate,92.1,y,6,,,syn == 63
+steane_separate,93.1,z,0,,,syn == 8
+steane_separate,94.1,z,1,,,syn == 16
+steane_separate,95.1,z,2,,,syn == 24
+steane_separate,96.1,z,3,,,syn == 32
+steane_separate,97.1,z,4,,,syn == 40
+steane_separate,98.1,z,5,,,syn == 48
+steane_separate,99.1,z,6,,,syn == 56
+steane_separate,100,cx,0 1,,,always
+steane_separate,101,cx,0 2,,,always
+steane_separate,102,cx,0 3,,,always
+steane_separate,103,cx,0 4,,,always
+steane_separate,104,cx,0 5,,,always
+steane_separate,105,cx,0 6,,,always
+steane_separate,106,cx,1 0,,,always
+steane_separate,107,cx,1 3,,,always
+steane_separate,108,cx,1 5,,,always
+steane_separate,109,cx,2 0,,,always
+steane_separate,110,cx,2 1,,,always
+steane_separate,111,cx,2 3,,,always
+steane_separate,112,cx,2 6,,,always
+steane_separate,113,cx,3 4,,,always
+steane_separate,114,cx,3 5,,,always
+steane_separate,115,cx,3 6,,,always
+steane_separate,116,swap,4 5,,,always
+steane_separate,117,cx,4 0,,,always
+steane_separate,118,cx,4 2,,,always
+steane_separate,119,cx,4 3,,,always
+steane_separate,120,cx,4 6,,,always
+steane_separate,121,cx,5 0,,,always
+steane_separate,122,cx,5 1,,,always
+steane_separate,123,cx,5 3,,,always
+steane_separate,124,cx,5 6,,,always
+steane_separate,125,cx,6 1,,,always
+steane_separate,126,cx,6 2,,,always
+steane_separate,127,cx,6 3,,,always
+steane_separate,128,cx,6 4,,,always
+steane_separate,129,cx,6 5,,,always
+steane_separate,130,h,3,,,always
+steane_separate,131,h,2,,,always
+steane_separate,132,h,1,,,always
+steane_syndrome,1,reset,7,,,always
+steane_syndrome,2,cx,0 7,,,always
+steane_syndrome,3,cx,2 7,,,always
+steane_syndrome,4,cx,4 7,,,always
+steane_syndrome,5,cx,6 7,,,always
+steane_syndrome,6,measure,7,0,,always
+steane_syndrome,7,reset,7,,,always
+steane_syndrome,8,cx,1 7,,,always
+steane_syndrome,9,cx,2 7,,,always
+steane_syndrome,10,cx,5 7,,,always
+steane_syndrome,11,cx,6 7,,,always
+steane_syndrome,12,measure,7,1,,always
+steane_syndrome,13,reset,7,,,always
+steane_syndrome,14,cx,3 7,,,always
+steane_syndrome,15,cx,4 7,,,always
+steane_syndrome,16,cx,5 7,,,always
+steane_syndrome,17,cx,6 7,,,always
+steane_syndrome,18,measure,7,2,,always
+steane_syndrome,19,reset,7,,,always
+steane_syndrome,20,h,7,,,always
+steane_syndrome,21,cx,7 0,,,always
+steane_syndrome,22,cx,7 2,,,always
+steane_syndrome,23,cx,7 4,,,always
+steane_syndrome,24,cx,7 6,,,always
+steane_syndrome,25,h,7,,,always
+steane_syndrome,26,measure,7,3,,always
+steane_syndrome,27,reset,7,,,always
+steane_syndrome,28,h,7,,,always
+steane_syndrome,29,cx,7 1,,,always
+steane_syndrome,30,cx,7 2,,,always
+steane_syndrome,31,cx,7 5,,,always
+steane_syndrome,32,cx,7 6,,,always
+steane_syndrome,33,h,7,,,always
+steane_syndrome,34,measure,7,4,,always
+steane_syndrome,35,reset,7,,,always
+steane_syndrome,36,h,7,,,always
+steane_syndrome,37,cx,7 3,,,always
+steane_syndrome,38,cx,7 4,,,always
+steane_syndrome,39,cx,7 5,,,always
+steane_syndrome,40,cx,7 6,,,always
+steane_syndrome,41,h,7,,,always
+steane_syndrome,42,measure,7,5,,always
+bb84_preparation,1,x,0,,,always
+bb84_preparation,2,h,0,,,always
+bb84_transmission,1,x,0,,,always
+bb84_transmission,2,h,0,,,always
+bb84_transmission,3,h,0,,,always
+bb84_transmission,4,measure,0,1,,always
+bb84_intercept_example,1,x,0,,,always
+bb84_intercept_example,2,h,0,,,always
+bb84_intercept_example,3,measure,0,0,,always
+bb84_intercept_example,4,reset,0,,,always
+bb84_intercept_example,5.1,x,0,,,c[0] == 1
+bb84_intercept_example,6,h,0,,,always
+bb84_intercept_example,7,measure,0,1,,always
+e91_pair,1,h,0,,,always
+e91_pair,2,cx,0 1,,,always
+e91_settings,1,h,0,,,always
+e91_settings,2,cx,0 1,,,always
+e91_settings,3,ry,0,,0.0,always
+e91_settings,4,ry,1,,0.7853981633974483,always
+e91_settings,5,measure,0,0,,always
+e91_settings,6,measure,1,1,,always
+teleport_bell_reference,1,h,0,,,always
+teleport_bell_reference,2,cx,0 3,,,always
+teleport_bell_reference,3,h,1,,,always
+teleport_bell_reference,4,cx,1 2,,,always
+teleport_bell_reference,5,cx,0 1,,,always
+teleport_bell_reference,6,h,0,,,always
+teleport_bell_reference,7,measure,0,0,,always
+teleport_bell_reference,8,measure,1,1,,always
+teleport_bell_reference,9.1,x,2,,,c[1] == 1
+teleport_bell_reference,10.1,z,2,,,c[0] == 1
+swap_remote_pair,1,h,0,,,always
+swap_remote_pair,2,cx,0 1,,,always
+swap_remote_pair,3,h,2,,,always
+swap_remote_pair,4,cx,2 3,,,always
+swap_remote_pair,5,cx,1 2,,,always
+swap_remote_pair,6,h,1,,,always
+swap_remote_pair,7,measure,1,0,,always
+swap_remote_pair,8,measure,2,1,,always
+swap_remote_pair,9.1,x,3,,,c[1] == 1
+swap_remote_pair,10.1,z,3,,,c[0] == 1
+steane_flag_probe,1,h,1,,,always
+steane_flag_probe,2,h,2,,,always
+steane_flag_probe,3,h,3,,,always
+steane_flag_probe,4,cx,6 5,,,always
+steane_flag_probe,5,cx,6 4,,,always
+steane_flag_probe,6,cx,6 3,,,always
+steane_flag_probe,7,cx,6 2,,,always
+steane_flag_probe,8,cx,6 1,,,always
+steane_flag_probe,9,cx,5 6,,,always
+steane_flag_probe,10,cx,5 3,,,always
+steane_flag_probe,11,cx,5 1,,,always
+steane_flag_probe,12,cx,5 0,,,always
+steane_flag_probe,13,cx,4 6,,,always
+steane_flag_probe,14,cx,4 3,,,always
+steane_flag_probe,15,cx,4 2,,,always
+steane_flag_probe,16,cx,4 0,,,always
+steane_flag_probe,17,swap,4 5,,,always
+steane_flag_probe,18,cx,3 6,,,always
+steane_flag_probe,19,cx,3 5,,,always
+steane_flag_probe,20,cx,3 4,,,always
+steane_flag_probe,21,cx,2 6,,,always
+steane_flag_probe,22,cx,2 3,,,always
+steane_flag_probe,23,cx,2 1,,,always
+steane_flag_probe,24,cx,2 0,,,always
+steane_flag_probe,25,cx,1 5,,,always
+steane_flag_probe,26,cx,1 3,,,always
+steane_flag_probe,27,cx,1 0,,,always
+steane_flag_probe,28,cx,0 6,,,always
+steane_flag_probe,29,cx,0 5,,,always
+steane_flag_probe,30,cx,0 4,,,always
+steane_flag_probe,31,cx,0 3,,,always
+steane_flag_probe,32,cx,0 2,,,always
+steane_flag_probe,33,cx,0 1,,,always
+steane_flag_probe,34,h,7,,,always
+steane_flag_probe,35,cx,7 0,,,always
+steane_flag_probe,36,cx,7 8,,,always
+steane_flag_probe,37,cx,7 2,,,always
+steane_flag_probe,38,cx,7 4,,,always
+steane_flag_probe,39,cx,7 8,,,always
+steane_flag_probe,40,cx,7 6,,,always
+steane_flag_probe,41,h,7,,,always
+steane_flag_probe,42,measure,7,0,,always
+steane_flag_probe,43,measure,8,1,,always
+bit_repeat_measurement,1,ry,0,,0.0,always
+bit_repeat_measurement,2,rz,0,,0.0,always
+bit_repeat_measurement,3,cx,0 1,,,always
+bit_repeat_measurement,4,cx,0 2,,,always
+bit_repeat_measurement,5,reset,3,,,always
+bit_repeat_measurement,6,cx,0 3,,,always
+bit_repeat_measurement,7,cx,1 3,,,always
+bit_repeat_measurement,8,x,3,,,always
+bit_repeat_measurement,9,measure,3,0,,always
+bit_repeat_measurement,10,reset,3,,,always
+bit_repeat_measurement,11,cx,1 3,,,always
+bit_repeat_measurement,12,cx,2 3,,,always
+bit_repeat_measurement,13,measure,3,1,,always
+bit_repeat_measurement,14,reset,3,,,always
+bit_repeat_measurement,15,cx,0 3,,,always
+bit_repeat_measurement,16,cx,1 3,,,always
+bit_repeat_measurement,17,measure,3,2,,always
+bit_repeat_measurement,18,reset,3,,,always
+bit_repeat_measurement,19,cx,1 3,,,always
+bit_repeat_measurement,20,cx,2 3,,,always
+bit_repeat_measurement,21,measure,3,3,,always
+bit_repeat_measurement,22,reset,3,,,always
+bit_repeat_measurement,23,cx,0 3,,,always
+bit_repeat_measurement,24,cx,1 3,,,always
+bit_repeat_measurement,25,measure,3,4,,always
+bit_repeat_measurement,26,reset,3,,,always
+bit_repeat_measurement,27,cx,1 3,,,always
+bit_repeat_measurement,28,cx,2 3,,,always
+bit_repeat_measurement,29,measure,3,5,,always
+bit_repeat_measurement,30.1,x,0,,,bitwise majority of three syndrome registers == 1
+bit_repeat_measurement,31.1,x,1,,,bitwise majority of three syndrome registers == 3
+bit_repeat_measurement,32.1,x,2,,,bitwise majority of three syndrome registers == 2
+bit_repeat_measurement,33,cx,0 2,,,always
+bit_repeat_measurement,34,cx,0 1,,,always

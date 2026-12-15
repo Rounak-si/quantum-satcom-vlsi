@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "C:\Users\Rounak\Desktop\QUANTUM\satellite-telemetry-reversible-logic\hybrid\exports.py", line 129, in run
+    backend=GenericBackendV2(n,basis_gates=["x","sx","rz","cx"],coupling_map=coupling,
+                             control_flow=True,noise_info=False,seed=SEED)
+  File "D:\QuantumTelemetryLab-Rounak\venv\Lib\site-packages\qiskit\providers\fake_provider\generic_backend_v2.py", line 175, in __init__
+    self._build_generic_target()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\QuantumTelemetryLab-Rounak\venv\Lib\site-packages\qiskit\providers\fake_provider\generic_backend_v2.py", line 250, in _build_generic_target
+    raise QiskitError(
+    ...<2 lines>...
+    )
+qiskit.exceptions.QiskitError: 'Provided basis gate cx needs more qubits than 1, which is the size of the backend.'

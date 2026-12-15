@@ -1,0 +1,10 @@
+module,status,scope
+Historical telemetry,COMPLETE — VERIFIED,"131 tracked hashes, archived regression and v1 datasets."
+Hamming and SECDED,COMPLETE — VERIFIED,"6,144 classical cases, reversible netlists, Aer sample and inverse checks."
+Four quantum codes,COMPLETE — VERIFIED,"522 supported error/state tests, stabilizers, logical operators and Bell references."
+Ancillas and flag,COMPLETE — LIMITED VERIFICATION,Specified input contracts; one Steane check and a bounded probe-fault model.
+BB84 / E91 / post-processing,COMPLETE — LIMITED VERIFICATION,"Protocol simulation, authenticated message interface and educational length policy."
+Satellite channel / repeater,COMPLETE — LIMITED VERIFICATION,"Illustrative geometries, memory and source assumptions."
+Teleportation and swapping,COMPLETE — VERIFIED,"Dynamic feedforward, conditioned and unconditioned fidelity checks."
+Classical controller,COMPLETE — VERIFIED,"Specified cycle semantics, fixed/adaptive reference equivalence, handoff and fault vectors."
+"Flight hardware, ASIC PPA, full QKD proof",NOT STARTED,Outside the simulation workstream. Student owns RTL-to-GDSII.

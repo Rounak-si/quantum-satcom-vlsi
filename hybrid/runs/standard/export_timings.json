@@ -1,0 +1,190 @@
+[
+  {
+    "circuit": "gate_x",
+    "export_and_two_compilations_s": 0.5759146000054898
+  },
+  {
+    "circuit": "gate_y",
+    "export_and_two_compilations_s": 0.3355135999881895
+  },
+  {
+    "circuit": "gate_z",
+    "export_and_two_compilations_s": 0.377127699990524
+  },
+  {
+    "circuit": "gate_h",
+    "export_and_two_compilations_s": 0.34182489999511745
+  },
+  {
+    "circuit": "gate_cx",
+    "export_and_two_compilations_s": 0.36101000000780914
+  },
+  {
+    "circuit": "gate_cz",
+    "export_and_two_compilations_s": 0.36109760000545066
+  },
+  {
+    "circuit": "gate_ccx",
+    "export_and_two_compilations_s": 0.4314445999916643
+  },
+  {
+    "circuit": "gate_swap",
+    "export_and_two_compilations_s": 0.346632500004489
+  },
+  {
+    "circuit": "gate_cswap",
+    "export_and_two_compilations_s": 0.454619800002547
+  },
+  {
+    "circuit": "gate_ch",
+    "export_and_two_compilations_s": 0.3199590000003809
+  },
+  {
+    "circuit": "uncompute_and",
+    "export_and_two_compilations_s": 0.5558829000074184
+  },
+  {
+    "circuit": "and3_direct",
+    "export_and_two_compilations_s": 0.4293938999908278
+  },
+  {
+    "circuit": "and3_clean",
+    "export_and_two_compilations_s": 0.5221529999980703
+  },
+  {
+    "circuit": "and3_borrowed",
+    "export_and_two_compilations_s": 0.5616687000001548
+  },
+  {
+    "circuit": "hamming_encode",
+    "export_and_two_compilations_s": 0.8050169000052847
+  },
+  {
+    "circuit": "hamming_correct",
+    "export_and_two_compilations_s": 4.038957199998549
+  },
+  {
+    "circuit": "secded_encode",
+    "export_and_two_compilations_s": 0.9024093000043649
+  },
+  {
+    "circuit": "secded_correct",
+    "export_and_two_compilations_s": 7.271091600006912
+  },
+  {
+    "circuit": "bit_encoder",
+    "export_and_two_compilations_s": 0.6754541999980574
+  },
+  {
+    "circuit": "bit_decoder",
+    "export_and_two_compilations_s": 0.5359678999957396
+  },
+  {
+    "circuit": "bit_reused",
+    "export_and_two_compilations_s": 1.0496677000046475
+  },
+  {
+    "circuit": "bit_separate",
+    "export_and_two_compilations_s": 0.8195417000097223
+  },
+  {
+    "circuit": "bit_syndrome",
+    "export_and_two_compilations_s": 0.8685376000066753
+  },
+  {
+    "circuit": "phase_encoder",
+    "export_and_two_compilations_s": 0.508944999994128
+  },
+  {
+    "circuit": "phase_decoder",
+    "export_and_two_compilations_s": 0.4696183000050951
+  },
+  {
+    "circuit": "phase_reused",
+    "export_and_two_compilations_s": 0.9703787999897031
+  },
+  {
+    "circuit": "phase_separate",
+    "export_and_two_compilations_s": 1.1501800999976695
+  },
+  {
+    "circuit": "phase_syndrome",
+    "export_and_two_compilations_s": 0.581981099996483
+  },
+  {
+    "circuit": "shor_encoder",
+    "export_and_two_compilations_s": 0.7718840000015916
+  },
+  {
+    "circuit": "shor_decoder",
+    "export_and_two_compilations_s": 0.8458918999967864
+  },
+  {
+    "circuit": "shor_reused",
+    "export_and_two_compilations_s": 3.915850200006389
+  },
+  {
+    "circuit": "shor_separate",
+    "export_and_two_compilations_s": 4.754243300005328
+  },
+  {
+    "circuit": "shor_syndrome",
+    "export_and_two_compilations_s": 2.142739100003382
+  },
+  {
+    "circuit": "steane_encoder",
+    "export_and_two_compilations_s": 1.81286980000732
+  },
+  {
+    "circuit": "steane_decoder",
+    "export_and_two_compilations_s": 1.8410728000017116
+  },
+  {
+    "circuit": "steane_reused",
+    "export_and_two_compilations_s": 5.0795375000016065
+  },
+  {
+    "circuit": "steane_separate",
+    "export_and_two_compilations_s": 6.580905700000585
+  },
+  {
+    "circuit": "steane_syndrome",
+    "export_and_two_compilations_s": 2.5916568000102416
+  },
+  {
+    "circuit": "bb84_preparation",
+    "export_and_two_compilations_s": 0.3357996999984607
+  },
+  {
+    "circuit": "bb84_transmission",
+    "export_and_two_compilations_s": 0.36836989999574143
+  },
+  {
+    "circuit": "bb84_intercept_example",
+    "export_and_two_compilations_s": 0.4552230999979656
+  },
+  {
+    "circuit": "e91_pair",
+    "export_and_two_compilations_s": 0.46734609999111854
+  },
+  {
+    "circuit": "e91_settings",
+    "export_and_two_compilations_s": 0.45272310001018923
+  },
+  {
+    "circuit": "teleport_bell_reference",
+    "export_and_two_compilations_s": 0.6515290999959689
+  },
+  {
+    "circuit": "swap_remote_pair",
+    "export_and_two_compilations_s": 0.6629633999982616
+  },
+  {
+    "circuit": "steane_flag_probe",
+    "export_and_two_compilations_s": 2.5638701999996556
+  },
+  {
+    "circuit": "bit_repeat_measurement",
+    "export_and_two_compilations_s": 1.5300922999886097
+  }
+]

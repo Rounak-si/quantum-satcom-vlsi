@@ -1,0 +1,12 @@
+circuit,dimension,max_identity_residual
+x,2,0.0
+y,2,0.0
+z,2,0.0
+h,2,2.220446049250313e-16
+cx,4,0.0
+cz,4,0.0
+ccx,8,0.0
+swap,4,0.0
+cswap,8,0.0
+ch,4,2.220446049250313e-16
+compute_copy,16,0.0

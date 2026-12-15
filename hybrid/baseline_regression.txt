@@ -1,0 +1,5 @@
+.............                                                            [100%]
+13 passed in 2.63s
+
+Acceptance audit passed: {'parity': 512, 'crc3': 2048, 'hamming74': 2048, 'grid2x2': 4096}
+

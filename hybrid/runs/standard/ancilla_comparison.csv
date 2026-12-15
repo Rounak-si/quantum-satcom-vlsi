@@ -1,0 +1,7 @@
+design,qubits,noise_lambda,shots,joint_correct,cx
+direct,4,0.0,2048,2048,14
+direct,4,0.01,2048,1835,14
+clean,5,0.0,2048,2048,18
+clean,5,0.01,2048,1784,18
+borrowed,5,0.0,2048,2048,24
+borrowed,5,0.01,2048,1688,24

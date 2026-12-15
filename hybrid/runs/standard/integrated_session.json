@@ -1,0 +1,33 @@
+{
+  "authentication_failure_command": "REJECT",
+  "authentication_failure_deliveries": 0,
+  "bell_commands": [
+    "X",
+    "Z",
+    "Z",
+    "X",
+    "Z",
+    "X",
+    "Z",
+    "X"
+  ],
+  "bell_outcomes": [
+    "10",
+    "01",
+    "01",
+    "10",
+    "01",
+    "10",
+    "01",
+    "10"
+  ],
+  "classical_cycles": 16506,
+  "error_counter": 2,
+  "events": 5500,
+  "final_flags": 15,
+  "key_bits": 6718,
+  "key_material_exported": false,
+  "key_release": true,
+  "mac": "HMAC-SHA-256; simulated authentication and payload integrity",
+  "sample_counter": 5486
+}

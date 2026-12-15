@@ -1,0 +1,9 @@
+# Hybrid upgrade checkpoint
+
+The verified historical backup is D:\QuantumTelemetryLab-Rounak\preservation-v2-20261213. Development is on hybrid-v2 in the Desktop repository. The historical working tree is preserved at the original commit. Both original repository archives have an entry-by-entry SHA-256 manifest. The tracked restore passed its original 13 tests and audit. Its 17 scientific datasets matched the saved hashes.
+
+The new classical correction sweep completed 6,144 cases. The four measured-feedback quantum codes passed the standard state suite. QKD and controller trials and the integrated authenticated test frame have executed. See hybrid/runs/standard/ for current evidence. The first circuit export attempted to put a two-qubit basis gate on a one-qubit target; its traceback was retained and the exporter now selects a one-qubit basis for that case.
+
+On 15 December 2026 the standard results and both historical archives were checked again. All 289 Desktop archive entries and all 306 working archive entries matched the preservation manifest. The frame integration now uses the actual FINAL response to gate payload authentication and delivery. An identical sample replayed with failed host authentication returned REJECT and delivered zero frames. The clean and corrected single-error frames passed in the accepted session. Double and selected triple corruption were rejected.
+
+The Windows x64 release includes CPython 3.14.6 and all 119 pinned wheels. A new environment built from that runtime installed the complete lock with package-index access disabled. Its standard run regenerated all 24 scientific CSV files with identical SHA-256 digests. See the [independent verification record](offline_verification.json) for profile-specific results, the [release guide](RELEASE.md) for archive checks and commands, and the [status inventory](runs/standard/module_status.csv) for verification limits.
